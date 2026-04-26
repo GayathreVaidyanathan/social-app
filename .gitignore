@@ -1,0 +1,7 @@
+@"
+node_modules/
+.env
+dist/
+backend/uploads/*
+!backend/uploads/.gitkeep
+"@ | Out-File -FilePath .gitignore -Encoding utf8
